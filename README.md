@@ -29,4 +29,5 @@ pentru vizualizarea și cumpărarea maiourilor de fotbal.
 - Logo – identitatea vizuală a aplicației
 
 ## Prototip Figma
-Link: INTRODU_LINKUL_FIGMA_AICI
+[Accesează prototipul](https://www.figma.com/design/aVQeVQioUo0YaMXdMtpGzS/Untitled?node-id=1-184)
+
